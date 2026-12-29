@@ -1,3 +1,3 @@
 # SHA-256 hashes of the public demo gallery passwords (shown on /galleries), not secrets
-f07e32221dbedd1b1aab31e108c90d3f1fdf3b77:src/lib/galleries.ts:generic-api-key:30
-f07e32221dbedd1b1aab31e108c90d3f1fdf3b77:src/lib/galleries.ts:generic-api-key:41
+d0424c580a1d8b4dabe7c746a3a0ab166a851d92:src/lib/galleries.ts:generic-api-key:30
+d0424c580a1d8b4dabe7c746a3a0ab166a851d92:src/lib/galleries.ts:generic-api-key:41
